@@ -1,0 +1,32 @@
+{
+  "data_version": 1,
+  "last_updated": "2026-12-26",
+  "heroes": [
+    {
+      "hero_id": "claude",
+      "name": "Claude",
+      "role": "ADC",
+      "meta_status": "buff",
+      "win_rate": 92,
+      "spell_id": "spell_purify",
+      "combo": "S1 -> Düz Vuruş -> S2 -> Ulti",
+      "tip": {
+        "tr": "Erken oyunda defansif kal, 2 eşya sonrası agresif oyna.",
+        "en": "Play safe early, go aggressive after 2 core items."
+      }
+    },
+    {
+      "hero_id": "dora",
+      "name": "Dora",
+      "role": "Mage",
+      "meta_status": "normal",
+      "win_rate": 85,
+      "spell_id": "spell_flicker",
+      "combo": "S1 -> S2 -> Ulti",
+      "tip": {
+        "tr": "Erken oyunda güvenli kal, kombonla arka safları hedef al.",
+        "en": "Play safe early, target the backline with your combo."
+      }
+    }
+  ]
+}
