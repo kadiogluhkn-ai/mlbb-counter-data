@@ -1,32 +1,7 @@
-{
-  "data_version": 1,
-  "last_updated": "2026-12-26",
-  "heroes": [
-    {
-      "hero_id": "claude",
-      "name": "Claude",
-      "role": "ADC",
-      "meta_status": "buff",
-      "win_rate": 92,
-      "spell_id": "spell_purify",
-      "combo": "S1 -> Düz Vuruş -> S2 -> Ulti",
-      "tip": {
-        "tr": "Erken oyunda defansif kal, 2 eşya sonrası agresif oyna.",
-        "en": "Play safe early, go aggressive after 2 core items."
-      }
-    },
-    {
-      "hero_id": "dora",
-      "name": "Dora",
-      "role": "Mage",
-      "meta_status": "normal",
-      "win_rate": 85,
-      "spell_id": "spell_flicker",
-      "combo": "S1 -> S2 -> Ulti",
-      "tip": {
-        "tr": "Erken oyunda güvenli kal, kombonla arka safları hedef al.",
-        "en": "Play safe early, target the backline with your combo."
-      }
-    }
-  ]
-}
+{"data_version":2,"last_updated":"2026-12-26","heroes":[
+{"name":"Ruby","meta_status":"buff"},{"name":"Argus","meta_status":"buff"},{"name":"Uranus","meta_status":"buff"},{"name":"Lukas","meta_status":"buff"},{"name":"Aldous","meta_status":"buff"},{"name":"X.Borg","meta_status":"buff"},{"name":"Silvanna","meta_status":"buff"},{"name":"Yu Zhong","meta_status":"buff"},{"name":"Phoveus","meta_status":"buff"},
+{"name":"Edith","meta_status":"buff"},{"name":"Arlott","meta_status":"buff"},{"name":"Sora","meta_status":"buff"},{"name":"Alice","meta_status":"buff"},{"name":"Zilong","meta_status":"buff"},{"name":"Chou","meta_status":"buff"},{"name":"Lapu-Lapu","meta_status":"buff"},{"name":"Jawhead","meta_status":"buff"},{"name":"Thamuz","meta_status":"buff"},
+{"name":"Minsitthar","meta_status":"buff"},{"name":"Guinevere","meta_status":"buff"},{"name":"Esmeralda","meta_status":"buff"},{"name":"Terizla","meta_status":"buff"},{"name":"Benedetta","meta_status":"buff"},{"name":"Lancelot","meta_status":"buff"},{"name":"Melissa","meta_status":"buff"},{"name":"Wanwan","meta_status":"buff"},{"name":"Natan","meta_status":"buff"},
+{"name":"Masha","meta_status":"nerf"},{"name":"Barats","meta_status":"nerf"},{"name":"Paquito","meta_status":"nerf"},{"name":"Cici","meta_status":"nerf"},{"name":"Nolan","meta_status":"nerf"},{"name":"Obsidia","meta_status":"nerf"},{"name":"Kalea","meta_status":"nerf"},
+{"name":"Freya","meta_status":"normal"},{"name":"Dyrroth","meta_status":"normal"},{"name":"Sun","meta_status":"normal"},{"name":"Fredrinn","meta_status":"normal"},{"name":"Angela","meta_status":"normal"},{"name":"Khufra","meta_status":"normal"}
+]}
