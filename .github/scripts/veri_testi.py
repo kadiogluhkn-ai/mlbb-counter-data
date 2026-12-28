@@ -10,9 +10,10 @@ govde = {
     "fields": ["main_hero", "main_hero_appearance_rate", "main_hero_ban_rate",
                "main_hero_win_rate", "main_heroid"],
 }
-istek = urllib.request.Request(YOL, data=json.dumps(govde).encode(), headers={
+BASLIK = {
     "content-type": "application/json", "x-appid": "2669606", "x-actid": "2669607",
-    "x-lang": "en", "user-agent": "mlbb-counter-data-test"})
+    "x-lang": "en", "user-agent": "mlbb-counter-data-test"}
+istek = urllib.request.Request(YOL, data=json.dumps(govde).encode(), headers=dict(BASLIK))
 
 def yaz(s):
     print(s)
@@ -49,7 +50,7 @@ ALAN = govde["fields"] + [f"data.{l}.{a}" for l in ("sub_hero", "sub_hero_last")
 def cek(g):
     for deneme in range(3):
         try:
-            ist = urllib.request.Request(YOL, data=json.dumps(g).encode(), headers=dict(istek.header_items()))
+            ist = urllib.request.Request(YOL, data=json.dumps(g).encode(), headers=dict(BASLIK))
             with urllib.request.urlopen(ist, timeout=60) as r:
                 c = json.load(r)
             print(f"cevap code={c.get('code')} message={c.get('message')}")
