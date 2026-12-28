@@ -4,7 +4,7 @@ on:
     - cron: "23 3 * * *"   # her gun 06:23 (Istanbul)
   workflow_dispatch:
   push:
-    paths: [".github/workflows/veri-guncelle.yml", ".github/scripts/veri_cek.py"]
+    paths: [".github/workflows/veri-guncelle.yml", ".github/scripts/veri_cek.py", ".github/scripts/yama_bak.py"]
 permissions:
   contents: write
 concurrency: veri-guncelle
@@ -14,9 +14,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - run: python3 .github/scripts/yama_bak.py
       - run: python3 .github/scripts/veri_cek.py
       - run: |
-          git add guncel.json
+          git add guncel.json yama.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
