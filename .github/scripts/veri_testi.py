@@ -40,3 +40,18 @@ for k in kayit:
     ad = ((d.get("main_hero") or {}).get("data") or {}).get("name")
     y = lambda a: f"{float(d.get(a) or 0) * 100:.2f}"
     yaz(f"| {ad} | {y('main_hero_win_rate')} | {y('main_hero_ban_rate')} | {y('main_hero_appearance_rate')} |")
+
+# Counter ve uyum listeleri (0 = rakip, 1 = takim)
+adlar = {k["data"]["main_heroid"]: k["data"]["main_hero"]["data"]["name"] for k in kayit}
+def liste(x):
+    return [[adlar.get(h.get("heroid"), h.get("heroid")), round(float(h.get("increase_win_rate") or 0) * 100, 2)] for h in (x or [])]
+for tur in ("0", "1"):
+    g = dict(govde, filters=[govde["filters"][0], {"field": "match_type", "operator": "eq", "value": tur}])
+    del g["fields"]
+    ist = urllib.request.Request(YOL, data=json.dumps(g).encode(), headers=dict(istek.header_items()))
+    with urllib.request.urlopen(ist, timeout=60) as r:
+        satir = (json.load(r).get("data") or {}).get("records") or []
+    print(f"TUR {tur}: {len(satir)} kayit")
+    for k in satir:
+        d = k.get("data", {})
+        print("ILISKI " + json.dumps({"t": tur, "h": adlar.get(d.get("main_heroid")), "iyi": liste(d.get("sub_hero")), "kotu": liste(d.get("sub_hero_last"))}, ensure_ascii=False))
