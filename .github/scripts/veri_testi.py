@@ -45,25 +45,21 @@ for k in kayit:
 adlar = {k["data"]["main_heroid"]: k["data"]["main_hero"]["data"]["name"] for k in kayit}
 def liste(x):
     return [[adlar.get(h.get("heroid"), h.get("heroid")), round(float(h.get("increase_win_rate") or 0) * 100, 2)] for h in (x or [])]
-ALAN = ["main_heroid"] + [f"data.{l}.{a}" for l in ("sub_hero", "sub_hero_last") for a in ("heroid", "increase_win_rate")]
+ALAN = govde["fields"] + [f"data.{l}.{a}" for l in ("sub_hero", "sub_hero_last") for a in ("hero", "heroid", "increase_win_rate")]
 def cek(g):
     for deneme in range(3):
         try:
             ist = urllib.request.Request(YOL, data=json.dumps(g).encode(), headers=dict(istek.header_items()))
             with urllib.request.urlopen(ist, timeout=60) as r:
-                return (json.load(r).get("data") or {}).get("records") or []
+                c = json.load(r)
+            print(f"cevap code={c.get('code')} message={c.get('message')}")
+            return (c.get("data") or {}).get("records") or []
         except Exception as e:
             print(f"deneme {deneme + 1} olmadi: {e}")
     return []
 for tur in ("0", "1"):
-    satir = []
-    for sayfa in range(1, 8):   # 20'ser 20'ser
-        g = dict(govde, pageSize=20, pageIndex=sayfa, fields=ALAN,
-                 filters=[govde["filters"][0], {"field": "match_type", "operator": "eq", "value": tur}])
-        parca = cek(g)
-        satir += parca
-        if len(parca) < 20:
-            break
+    g = dict(govde, fields=ALAN, filters=[govde["filters"][0], {"field": "match_type", "operator": "eq", "value": tur}])
+    satir = cek(g)
     print(f"TUR {tur}: {len(satir)} kayit")
     for k in satir:
         d = k.get("data", {})
