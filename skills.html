@@ -58,7 +58,7 @@ el(t,'button','↩','geri').onclick=()=>location.hash=''}
 const yon=()=>{const n=decodeURIComponent(location.hash.slice(1));document.body.classList.toggle('icerde',!!K[n]);K[n]?detay(n):ana()};onhashchange=yon;yon();
 /* Günlük güncel veri: guncel.json gelirse oranlar ve listeler onunla değişir, gelmezse sayfadakiler kalır */
 (async()=>{const t='?t='+Math.floor(Date.now()/36e5);for(const u of ['https://raw.githubusercontent.com/kadiogluhkn-ai/mlbb-counter-data/main/guncel.json','guncel.json']){try{const r=await fetch(u+t);if(!r.ok)continue;const G=await r.json();
-for(const [n,v] of Object.entries(G.h)){const h=K[n];if(!h)continue;Object.assign(h,v);h.ban1=h.banZ=h.ban2=h.banU=null}
+for(const [n,v] of Object.entries(G.h)){const h=K[n];if(!h)continue;h.ban1=h.banZ=h.ban2=h.banU=null;Object.assign(h,v)}
 document.querySelector('footer').append(document.createElement('br'),'Oranlar ve counter listeleri: son '+G.gun+' gün, tüm kademeler · güncelleme '+G.tarih.split('-').reverse().join('.'));
 yon();return}catch(e){}}})();
 </script></body></html>

@@ -6,7 +6,7 @@ YOL = "https://api.gms.moontontech.com/api/gms/source/2669606/2756569"   # son 7
 BASLIK = {"content-type": "application/json", "x-appid": "2669606", "x-actid": "2669607",
           "x-lang": "en", "user-agent": "mlbb-counter-data"}
 ALAN = ["main_hero", "main_hero_appearance_rate", "main_hero_ban_rate", "main_hero_win_rate", "main_heroid"] + [
-    f"data.{l}.{a}" for l in ("sub_hero", "sub_hero_last") for a in ("hero", "heroid", "increase_win_rate")]
+    f"data.{l}.{a}" for l in ("sub_hero", "sub_hero_last") for a in ("hero", "heroid", "increase_win_rate", "hero_win_rate")]
 nk = lambda x: re.sub("[^a-z]", "", str(x).lower())
 
 def cek(tur):   # "0" rakip, "1" takim
@@ -40,17 +40,29 @@ def liste(x):
             for h in (x or []) if ad(h.get("heroid"))]
 yuzde = lambda d, a: f"{float(d.get(a) or 0) * 100:.2f}%"
 
+# Listelerin ustundeki karsilastirma kutusu: {ben: kahramanin orani, h: listenin ilki, o: onun orani}
+ORANLAR = {ad(d["main_heroid"]): yuzde(d, "main_hero_win_rate") for d in rakip}
+def kutu(d, x):
+    for h in x or []:
+        n = ad(h.get("heroid"))
+        if n:
+            o = f"{float(h['hero_win_rate']) * 100:.2f}%" if h.get("hero_win_rate") else ORANLAR.get(n)
+            return {"ben": yuzde(d, "main_hero_win_rate"), "o": o, "h": n} if o else None
+    return None
+
 H = {}
 for d in rakip:
     n = ad(d["main_heroid"])
     if n:
         H[n] = {"kazanma": yuzde(d, "main_hero_win_rate"), "secim": yuzde(d, "main_hero_appearance_rate"),
                 "ban": yuzde(d, "main_hero_ban_rate"),
-                "enCokZorlayan": liste(d.get("sub_hero")), "enZorlayan": liste(d.get("sub_hero_last"))}
+                "enCokZorlayan": liste(d.get("sub_hero")), "enZorlayan": liste(d.get("sub_hero_last")),
+                "ban1": kutu(d, d.get("sub_hero")), "banZ": kutu(d, d.get("sub_hero_last"))}
 for d in takim:
     n = ad(d["main_heroid"])
     if n in H:
-        H[n].update(enIyiTakim=liste(d.get("sub_hero")), uyumsuz=liste(d.get("sub_hero_last")))
+        H[n].update(enIyiTakim=liste(d.get("sub_hero")), uyumsuz=liste(d.get("sub_hero_last")),
+                    ban2=kutu(d, d.get("sub_hero")), banU=kutu(d, d.get("sub_hero_last")))
 
 tam = [n for n, v in H.items() if 20 < float(v["kazanma"][:-1]) < 80 and
        all(v.get(a) for a in ("enCokZorlayan", "enZorlayan", "enIyiTakim", "uyumsuz"))]
