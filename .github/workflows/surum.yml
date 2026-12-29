@@ -1,0 +1,39 @@
+name: Guncellemeyi gonder
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Sürüm etiketi (örn. 1.0.9)"
+        required: true
+      deneme:
+        description: "Sadece kontrol et, yazma"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: surum
+  cancel-in-progress: false
+jobs:
+  surum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: APK'yı kontrol et, surum.json yaz
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          DENEME: ${{ inputs.deneme }}
+        run: python3 .github/scripts/surum.py
+      - name: Kaydet
+        run: |
+          git diff --quiet -- surum.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "surum ${{ github.event.release.tag_name || inputs.tag }}" surum.json
+          git push -q origin HEAD:main
