@@ -1,0 +1,34 @@
+name: Koc taslagi
+# Site verisi degisince taslak ve ozet hazirlanir. Uygulamanin okudugu koc.json yalniz onayla degisir.
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+    inputs:
+      onayla:
+        description: "Taslagi yayinla (koc.json)"
+        type: boolean
+        default: false
+  push:
+    paths: ["skills.html", ".github/scripts/koc_uret.js", ".github/scripts/koc_cumle.txt"]
+permissions:
+  contents: write
+concurrency: koc-taslak
+jobs:
+  taslak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/koc_uret.js skills.html .github/scripts/koc_cumle.txt koc_taslak.json koc.json koc_ozet.md
+      - name: Onaylandiysa yayinla
+        if: ${{ inputs.onayla }}
+        run: cp koc_taslak.json koc.json
+      - run: |
+          cmp -s koc_taslak.json koc.json && rm koc_taslak.json || true
+          git add -A koc_ozet.md koc_taslak.json koc.json 2>/dev/null || git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Koc verisi: ${{ inputs.onayla && 'yayinlandi' || 'taslak' }}"
+          git push -q

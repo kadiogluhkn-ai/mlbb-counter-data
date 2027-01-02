@@ -1,0 +1,134 @@
+Aamon|Kaçışı az, canı düşük rakibi yakala: hızlıca bitir.|Tanklar ve uzun süreli hasar seni yorar: uzatmadan vur çık.|Dayanıklı kal, uzun dövüşe çek.
+Akai|Hareketi zayıf rakibi ultinle köşeye sıkıştır.|Kontrol silen ya da dönüşen rakip ultinden kaçar: ona harcama.|Kontrol silme ya da kaçış skillini ultisine sakla.
+Aldous|Erken baskı kuramayan rakibe karşı 1. skillinle yük kas.|Erken güçlü rakip yük kasmanı zorlaştırır: güvenli oyna.|Erken baskı yap, yük kasmasına izin verme.
+Alice|Patlama hasarı ve kaçışı olmayan rakibin üstüne git.|İyileşme kesen ve infaz yapan rakip ultinde seni bitirir.|İyileşme kesme itemi al, ultisinde dağıl.
+Alpha|Kaçışı zayıf rakip skillerinden kaçamaz: baskı kur.|Çok hareketli rakip skillerinden sıyrılır: sabırlı at.|Skillerini kaçış skillinle boşa düşür.
+Alucard|Kırılgan suikastçıyı kovala: can çalarak ayakta kalırsın.|Kontrol yersen can çalamazsın: kontrolü bekleyip gir.|Kontrol et, can çalmasına fırsat verme.
+Angela|Hareketi zayıf rakibi yavaşlat, takımını hızlandır.|Çevik suikastçılar ani hasarla seni hedefler: arkada kal.|Ani hasarla yakala, kontrolle durdur.
+Argus|Kaçamayan rakibe yapışınca bırakma.|Fiziksel savunmalı tanklar düz vuruşunu eritir: onlara dalma.|Fiziksel savunma al, ultisinde geri çekil.
+Arlott|Canı düşük dövüşçüyü kontrol edip ani hasarla bitir.|Dayanıklı dövüşçüler seni yorar: uzun dövüşe girme.|Dayanıklı kal, takası uzat.
+Atlas|Kaçış skilli olmayan kırılgan rakipleri ultine topla.|Geri iten rakip 2. skillini keser: o skilli bekle.|2. skill halindeyken geri it.
+Aulus|Kaçışı zayıf, kırılgan rakibe dal: kontrole bağışıksın.|Seni uzakta tutan rakip güçlü vuruşunu boşa düşürür.|Mesafe koru, güçlendirilmiş vuruşundan kaç.
+Aurora|Üstüne dalan rakibi skillerinle olduğu yerde durdur.|Skillerin gecikmeli: çevik rakip kaçar, yaklaşınca at.|Gecikmeli skillerinden yana kaç.
+Badang|Kaçışı zayıf rakibi 2. skill ve ultiyle duvara sıkıştır.|Çevik rakip 2. skillinden kaçar: kaçışı bitince kullan.|2. skillinden kaçmak için atılmanı sakla.
+Balmond|Kaçamayan kırılgan rakibe yaklaşınca bırakma.|Menzilli rakip seni uzaktan döver: çalıdan yaklaş.|Menzilinin dışında kal, uzaktan vur.
+Bane|Canı çok, hasarı az tanklara karşı uzun dövüş sana yarar.|Uzaktan ağır vuran büyücü seni yaklaşamadan eritir.|Uzaktan vur, yanaşmasına izin verme.
+Barats|Kontrole dayanan tanklar sana az etki eder: üstlerine git.|Çevik nişancılar seni dolaşarak eritir: tek kovalama.|Hareket ederek vur, skillerinden kaç.
+Baxia|Kalkan ve yenilenmeye dayanan rakibi eritirsin.|Gerçek hasarlı çevik nişancı seni uzaktan döver.|Uzakta kal, sabit hasarla erit.
+Beatrix|Hareket skilli olmayan rakibi uzaktan rahat vurursun.|Kontrol ve ani hasar seni bitirir: kaçışını sakla.|Kontrol at, ani hasarla bitir.
+Belerick|Yaklaşmak zorunda olan suikastçıları kontrol et.|Uzun menzilliler seni uzaktan yıpratır: minyon arkasında kal.|Uzaktan vur, kışkırtma menziline girme.
+Benedetta|2. skillinle rakibin tahmin edilen kontrolünü engelle.|Hareket skillini kilitleyen rakip tehlikeli: erken dalma.|2. skillini bitirmeden kontrolünü atma.
+Brody|Erken oyunda zayıf, kaçışsız rakibi menzilden döv.|Çok atılan, kontrole bağışık rakip dibine girer: mesafe koru.|Dibine gir, yük biriktirmesine izin verme.
+Bruno|Erken zayıf nişancılarla takas yap: hasarın yüksek.|Fiziksel savunmalı tanklar sana az hasar yedirir.|Fiziksel savunma al, üstüne yürü.
+Carmilla|Dayanıklılığı düşük yakın dövüşçünün savunmasını çal.|Kontrolünü silen rakip senden kurtulur: ona güvenme.|Kontrol silmeyi ultisine sakla.
+Cecilion|Yavaş dövüşçüleri yaklaşamadan uzaktan erit.|Hızlı yaklaşan suikastçı seni bitirir: duvar dibinde durma.|Hızla yaklaş, yük kasmadan bitir.
+Chang’e|Kısa menzilli, yavaş rakibi ultinle uzaktan erit.|Ani hasarlı çevik suikastçılar seni hedefler: takımda kal.|Ultisinden kaç, ani hasarla dal.
+Chip|Kaçışı zayıf, kırılgan rakipte dövüş başlat.|Portallarını rakip de kullanır: güçlü takım dövüşçüsüne dikkat.|Portalını kendi dalışın için kullan.
+Chou|Yavaş dövüşçüye vur-kaç yap.|Uzun menzilliler yaklaşmadan canını alır: çalıdan gir.|Uzaktan döv, dibine girmesini bekleme.
+Cici|Azami can hasarınla tankları uzaktan eritirsin.|Hedefli kontrol seni durdurur: o skilli bekle.|Hedefli kontrolle durdur.
+Claude|Kontrolü zayıf rakipten 2. skillinle kolayca sıyrılırsın.|Güçlü kontrol hareketini keser: 2. skilli kaçışa sakla.|Kontrol at, atılmasını beklet.
+Clint|Menzili kısa rakibi menzil farkıyla döv.|Patlamalı nişancılar erken takasta seni geçer.|Yakın takasa zorla, erken bastır.
+Cyclops|Hareketi zayıf orta menzilli rakibi kısa beklemeyle döv.|Kaçışın yok: atılan ve kontrollü rakibe karşı arkada dur.|Atılıp kontrol et, kaçışı yok.
+Diggie|Kontrolcü rakipte takımını ultinle kurtar.|Çevik suikastçılar seni kolay yakalar: tek gezme.|Ani hasarla yakala, savunması yok.
+Dori|Kaçışsız büyücü ve nişancıyı uzaktan sersemlet.|Çok hareketli rakibe skillerin zor isabet eder: yaklaşınca at.|Gecikmeli skillerinden kaç, dibine gir.
+Dyrroth|Hareketi zayıf rakibi kovala: yakın patlaman güçlü.|Yavaşlatan ve mesafe tutan rakip seni yorar.|Yavaşlat, mesafe koru; zırhını kırmasına izin verme.
+Edith|Yavaş ve kırılgan rakibi ani hasarla bitir.|Kontrol silen nişancıyı tutamazsın: kontrolünü bekle.|Kontrol silmeyi sakla, menzil koru.
+Esmeralda|Kalkanlı rakibe karşı kalkanını çalarsın: üstüne git.|Çevik nişancılar sana yetişilmeden vurur: ani yakala.|Hareket ederek döv, kalkan alma savaşına girme.
+Estes|Patlama hasarı olmayan rakibe karşı takımı ayakta tut.|Ani hasarlı rakip seni saniyede indirir: en arkada dur.|Önce onu indir; iyileşme kesme al.
+Eudora|Kırılgan rakibi kontrol edip tek kombo ile indir.|Dalan ve hedefli kontrolü silen rakibe karşı savunmasızsın.|Dal ya da kontrolünü sil; kaçışı yok.
+Fanny|Hedefli kontrolü olmayan kırılgan rakibi avla.|Hareketi kilitleyen rakip seni düşürür: enerjini kolla.|Hareket kilitleme skillini ona sakla.
+Faramis|Tek hedefe yüklenen rakibe karşı ultinle takımı kurtar.|Çok hareketli rakibi yakalayamazsın: yaklaşınca skill at.|Hareket ederek 1. skillinden kaç.
+Floryn|Hasarı düşük rakibe karşı uzun dövüşte üstünsün.|Çevik ve patlamalı suikastçılar seni hedefler: takımda kal.|Önce onu yakala, iyileşme kesme al.
+Franco|Kaçışı zayıf rakibi kancayla çek.|Kontrole bağışık ve çevik rakip senden kurtulur.|Minyon arkasında dur, kancasından kaç.
+Fredrinn|Patlamaya dayanan büyücüler seni tek atamaz: üstüne git.|Gerçek hasarlı nişancılar seni hızla eritir: onlara dalma.|Gerçek hasarla erit, uzakta kal.
+Freya|Canı az nişancıya uzun dövüşte üstünsün.|Phoveus yakınında skill kullanma: atılmaların onu tetikler.|Kontrolle durdur, uzun dövüşten kaçın.
+Gatotkaca|Kaçışsız nişancıya kontrolle dal.|Kontrol silen rakip etkini azaltır: silmesini bekle.|Kontrol silmeyi ultisine sakla.
+Gloo|Güçlü kontrolü olmayan büyücüye yapışıp sürükle.|Hareketli nişancıya yapışamazsın, kolay ölürsün.|Yapışmasından atılarak kaç.
+Gord|Hareketi zayıf yakın dövüşçüyü uzaktan erit.|Üstüne atlayan rakip tehlikeli: kaçış büyünü sakla.|Atılıp dibine gir, skill kanalını kes.
+Granger|Kaçışsız kırılgan rakibe 1. skillinle yüklen.|Tek hedefi hızlı indiren rakip seni yakalar: arkada kal.|Ani hasarla yakala, savunması yok.
+Grock|Duvarını geçemeyen rakibi sıkıştır.|Atılan büyü hasarlı rakip etrafında dolaşır: kovalama.|Duvar yanında dövüşme.
+Guinevere|Erken oyunda zayıf rakibe sürekli baskı yap.|Kontrole bağışık ya da güçlü kontrollü rakip kombonu bozar.|Kombosunu kontrolle kes.
+Gusion|Kaçışsız kırılgan rakibi kovalayıp indir.|Hedefli kontrolü olan tanka yakalanma: kaçamazsın.|Hedefli kontrolle durdur.
+Hanabi|Kontrole dayanan rakibi 1. skillinle yok say.|Patlamalı rakip kalkanını hızla kırar: mesafe koru.|Ani hasarla kalkanını kır.
+Hanzo|Kaçışsız kırılgan rakibi ultinle güvenle yokla.|Çok hareketli rakipte yük biriktirmek zor: orman kas.|Hareketli kal, bedenini bulup vur.
+Harith|Kontrole dayanan, kısa menzilli rakibe üstünsün.|Ultinden hızla çıkan rakip kaçar: ultiyi yakına sakla.|Ultisinin alanından hemen çık.
+Harley|Hareketi zayıf kırılgan rakibe hareket halinde vur.|Tanklar ultini karşılar: tanka değil arkadakine at.|Dayanıklı kal, ultisini bloke et.
+Hayabusa|Kontrolü olmayan kırılgan rakibi ultinle indir.|Hedefli kontrol seni kilitler: o skilli bekle.|Hedefli kontrolü ona sakla.
+Helcurt|Kırılgan büyücü ve nişancıyı atılıp indir.|Bitiremediğin tanklara dalma: kontrole yakalanırsın.|Takımla gez, kontrolle yakala.
+Hilda|Patlaması düşük rakiple uzun dövüşte üstünsün.|İyileşmesi güçlü rakip infazından kurtulur.|Yenilenerek uzun dövüş, çalıdan uzak dur.
+Hirara|Korumasız arka hattı hızla dalıp indir.|Hedefli skilli suikastçıya karşı kırılgansın.|Hedefli skillle yakala, canı az.
+Hylos|Kaçışı olmayan rakibi 2. skillinle tut.|Çevik nişancıyı tutamazsın, seni de indirir.|Hareketli kal, halkasından çık.
+Irithel|Menzili kısa rakibi geri geri vurarak erit.|Atılman yok: kontrol ve kısıtlamaya karşı arkada dur.|Kontrolle yakala, atılması yok.
+Ixia|Kısa menzilli rakibi mesafe tutarak döv.|Patlama ve sert kontrol seni bitirir: kaçış büyünü sakla.|Üstüne atıl, ani hasarla bitir.
+Jawhead|Savunma skilli olmayan kırılganı ultinle fırlatıp bitir.|Dayanıklı rakip patlamandan sağ çıkar: ona dalma.|Dayanıklı kal, patlamasından sonra karşılık ver.
+Johnson|Patlamalı yakın dövüşçüye savunmanla üstünsün.|Çevik büyü hasarlı rakip arabandan kaçar.|Arabasından yana kaç, büyü hasarıyla vur.
+Joy|Hareketi zayıf rakibi 2. skillinle rahat yakala.|Hareket kilitleyen rakip kombonu bozar: o skilli bekle.|Hareket kilidini 2. skilline sakla.
+Julian|Erken zayıf rakibe karşı üstünlüğü biriktir.|Çok hareketli rakibe isabet zor: skilli boşa atma.|Hareketli kal, skillerinden kaç.
+Kadita|Kaçışsız rakibi 2. skillle havaya kaldır.|Uzun menzil ve hareket seni uzak tutar: çalıdan gir.|Mesafe koru, dalışını kaçışla boşa çıkar.
+Kagura|Kaçışı olmayan arka hattı ultinle indir.|Kontrole bağışık rakipler kombondan çıkar.|Şemsiyesini geri alamadan üstüne git.
+Kaja|Kaçışsız taşıyıcıyı ultinle kendi takımına çek.|Ultin arındırılamaz ama hareketli rakip yine kaçabilir.|Ultisine karşı takım arkadaşının yanında kal.
+Kalea|Kaçışı zayıf rakibi tutup takımına taşı.|Kontrole bağışık rakibi tutamazsın.|Bağışıklık verirken tutmasını boşa çıkar.
+Karina|Kaçışsız nişancının düz vuruşunu engelleyip indir.|Kontrollü tanklar hasarını karşılar: onlara dalma.|Tankla yakala, kontrol et.
+Karrie|Canı yüksek tankları yüzde hasarınla erit.|Uzun menzilliler seni döver: menzilin orta, dikkatli ilerle.|Uzaktan vur, yüzde hasarına uzun dövüş verme.
+Khaleed|Kaçışı zayıf rakibi kombona hapset.|Geri iten ve havaya kaldıran rakip 2. skillini keser.|2. skill yaparken geri it.
+Khufra|Hareket skilliyle dövüşen rakibi 2. skillinle kes.|Dayanıklı tanklar kontrolünü umursamaz.|2. skill halindeyken atılma.
+Kimmy|Nişan skilli atan rakibe yürürken vurarak üstünsün.|Patlamalı ve çevik rakip seni yakalar: mesafeni koru.|Hızla yaklaş, ani hasarla indir.
+Lancelot|Gecikmeli büyücülerin skillinden 1. skillle sıyrıl.|Hareket kısıtlayan rakip ultini ve atılmanı keser.|Hareket kilidiyle atılmasını kes.
+Lapu-Lapu|Kaçışsız kırılgan rakibe dalıp bitir.|Geri iten çevik nişancı ultinden kaçar.|Ultisinden atılarak ya da geri iterek kaç.
+Layla|Yavaş tankları menzil farkınla döv.|Suikastçılar üstüne atlayınca erirsin: takımın arkasında dur.|Üstüne atıl, kaçışı yok.
+Leomord|Kaçışsız büyücüyü atınla ez.|Kontrollü rakip hücumunu keser: kontrolü bekle.|Kontrolle durdur.
+Lesley|Gerçek hasarınla itemli tankları erit.|Çok atılan suikastçı menzil üstünlüğünü bozar.|Birden fazla atılmayla dibine gir.
+Ling|Kırılgan rakibi duvardan dalıp indir.|Hedefli kontrol ve patlama seni bitirir: kontrolü bekle.|Hedefli kontrolü ona sakla.
+Lolita|Mermi ve menzil skillerini kalkanınla blokla.|Patlamalı yakın dövüşçüler seni zorlar.|Dibine gir, kalkanının arkasından vur.
+Lukas|Kaçışı ve kontrolü zayıf rakiple yakın dövüş.|Patlama ve kontrol seni yaklaşamadan durdurur.|Kontrol et, uzak tut.
+Lunox|Patlaması ve iyileşmesi olmayan rakiple takas yap.|Çok hareketli rakip menzilinden kaçar: yaklaşınca vur.|Girip çık, kontrolü yok.
+Luo Yi|Yavaş rakibe mühür bindirip patlat.|Çok iyileşen rakibi bitiremezsin: iyileşme kesme al.|İyileşerek dayan, mühürlerden dağıl.
+Lylia|Atılması olmayan tankı gölge alanında tut.|Çevik suikastçı seni yakalar: gölgeyi erken kur.|Gölge kurulmadan üstüne git.
+Marcel|Hareketi zayıf rakibi ultinle yakala.|Dokunulmaz olan rakip ultinden kaçar: ona harcama.|Ultisine dokunulmazlığını sakla.
+Martis|Kaçışsız rakibe 1. ve 2. skill kombosu vur.|Uzun dövüşe dayanan dövüşçü seni geçer.|Patlamasını karşıla, sonra uzat.
+Masha|Patlamalı büyücüler senin için kolay av.|Çok atılan rakip dalışını boşa çıkarır, odaklanırsan ölürsün.|Dalışından kaç, sonra hep birlikte vur.
+Mathilda|Kaçışsız rakibi taciz edip kontrol et.|Çok kontrollü tanklar seni yakalar.|Kontrolle yakala, dönmeden durdur.
+Melissa|Ultini aşamayan yakın dövüşçüye karşı rahatsın.|Uzun menzilli büyücüler seni dışarıdan döver.|Ultisinin dışından uzaktan vur.
+Minotaur|Kombo yapan rakibi kontrolünle kes.|Yavaşsın: uzun menzilli nişancı seni döver.|Uzaktan vur, öfkesi dolunca dağıl.
+Minsitthar|Hareket skilline dayanan rakibi ultinle kilitle.|Hızlı yürüyen rakip ultinden yürüyüp çıkar.|Ultisinin alanından koşarak çık.
+Miya|Hedefli kontrolden sıyrılıp karşılık ver.|Alan hasarı görünmezken de vurur: kümeden uzak dur.|Görünmezken alan hasarı at.
+Moskov|Hareketi zayıf dövüşçüyü atılıp duvara mıhla.|Hızla yaklaşan suikastçı seni indirir: arkada dur.|Hızla dibine gir.
+Nana|Ölümcül kombolu rakipten pasifinle kurtul.|Kovalayan rakip pasifin bitince seni yakalar.|Pasifi bitene kadar kovala.
+Natalia|Kontrolü ve patlaması olmayan kırılganı avla.|Hareket kısıtlayan rakip tehlikeli: görünmeden yaklaş.|Birlikte gez, hareketini kilitle.
+Natan|Yavaş tankların kontrolünden ultinle kaç.|Hedefli kontrol ve patlama seni bitirir.|Hedefli kontrolle yakala.
+Nolan|Hareket skilli olmayan kırılganı yarıklarınla vur.|Dayanıklı ve sürekli vuran rakip patlamandan sağ çıkar.|Dayan, patlaması bitince vur.
+Novaria|Kısa menzilli büyücüleri erişemeden döv.|Hedefli patlaması olan suikastçı dibine girer.|Üstüne atıl, ani hasarla bitir.
+Obsidia|Atılan rakibin kaçışını ultinle kapat.|Erken koridorda zayıfsın: güvenli farm yap.|Erken baskı yap.
+Odette|Kesme skilli olmayan rakibe ultinle yüklen.|Kontrol ultini keser: kontroller bitince aç.|Ultisini kontrolle kes.
+Paquito|Savunma skilli olmayan kırılganı atılıp indir.|Canın az: güçlü kontrollü rakibe yakalanma.|Kontrolle yakala, kırılgandır.
+Pharsa|Yavaş arka hattı çok uzaktan erit.|İten ve çeken skiller ultini keser: güvenli yerden aç.|Ultisini itme ya da kontrolle kes.
+Phoveus|Çok atılan rakip seni güçlendirir: üstüne git.|Menzilli ve kontrollü rakibe karşı zorlanırsın.|Yakınında atılma; uzaktan kontrol et.
+Popol and Kupa|Kaçışsız kırılganı 1. ve 3. skillle kilitle.|Patlamalı suikastçılara karşı dikkat: tuzak kur.|Dalıp Popol'a yüklen.
+Rafaela|Patlaması ve hareketi zayıf rakibe karşı rahatsın.|Çevik suikastçı seni hedefler: takımın yanında kal.|Önce onu yakala.
+Roger|Kaçışı zayıf kırılganı iki formunla kovala.|Hareket kısıtlayan rakip form geçişini bozar.|Hareket kilidini form değişimine sakla.
+Ruby|Patlamalı dövüşçüleri can çalarak geçersin.|Hareketli nişancılar skillinden kaçar: kovalama.|İyileşme kesme al, mesafe koru.
+Saber|Kırılgan rakibi ultinle tek başına indir.|Koruma veren destek hedefini kurtarır: önce onu gözle.|Takımla gez, koruma skilli kullan.
+Selena|Yavaş rakibi 2. skill okuyla sersemlet.|Kontrole direnen rakip okunu boşa çıkarır.|Okunun önüne minyon al.
+Silvanna|Arka hattı ultinle içeri kilitle.|Çok kontrollü dövüşçü 2. skillini keser.|2. skill yaparken kontrol et.
+Sora|Kaçışsız kırılgana dalıp alan kontrolü yap.|Hareketli ve geri iten rakip yük biriktirmeni engeller.|Geri it, 1. skillinden kaç.
+Sun|Hasarı düşük tankları zırh kırarak erit.|Can çalan dövüşçü kopyalarından beslenir.|Can çal, kopyalarına vur.
+Suyou|Atılması olmayan rakibi uzun patlamayla kovala.|Kontrol basılı skillini keser: kontrolleri bekle.|Basılı tutarken kontrol at.
+Terizla|Hafif yakın dövüşçüyü ağır hasarınla ez.|Hareketli ve menzilli rakibe isabet zor.|Hareketli kal, uzaktan vur.
+Thamuz|Diğer sürekli hasarcı dövüşçülere koridorda üstünsün.|Çevik nişancı seni dolaşarak eritir: uzaktan kovalama.|Yavaşlat, geri geri vur.
+Tigreal|Düz vuruşla oynayan rakibe pasifinle üstünsün.|Menzilli büyücüler seni uzaktan döver: çalıdan başlat.|Uzaktan büyüyle vur, ultisinden dağıl.
+Uranus|Hasarı düşük rakibe karşı sonsuza dek dayanırsın.|Menzilli rakipleri yakalayamazsın: takımla git.|İyileşme kesme al, uzaktan vur.
+Vale|Yavaş dövüşçüyü uzaktan skillle erit.|Hedef alınamayan suikastçıya kontrolün boşa gider.|Dokunulmazlıkla kontrolünü atlat.
+Valentina|Patlaması ve hareketi zayıf rakibe sürekli hasar ver.|Dalan ve patlamalı rakibe karşı arkada dur.|Üstüne atıl, ani hasarla bitir.
+Valir|Hareketi zayıf rakibi yakıp uzak tut.|Çevik suikastçı 1. skillinden kaçar: 2. skilli sakla.|Atılarak dibine gir.
+Vexana|Arka hat hasarcılarını alan skilliyle vur.|Hareketli suikastçı seni hedefler: takımda kal.|Atılıp dibine gir.
+Wanwan|Kısa menzilli ağır rakibi dans ederek erit.|Canın az: uzun menzilli büyücü seni yıpratır.|Uzaktan yokla, dayanıksızdır.
+X.Borg|Yavaş dövüşçüyü 1. skillle yürürken erit.|Patlamalı dövüşçü zırhın yokken seni bitirir: geri çekil.|Zırhını kır, sonra ani hasarla yüklen.
+Xavier|Atılması ve patlaması olmayan rakibi uzaktan döv.|Hızla yaklaşan rakip tehlikeli: kaçış büyünü sakla.|Hızla yaklaş.
+Yi Sun-shin|Kontrolü olmayan rakibe iki silahla gir çık.|Kontrol silah değişimini keser: kontrolü bekle.|Kontrolle durdur.
+Yin|Atılması olmayan kırılganı halkayla sersemletip indir.|Skill kesen dövüşçü ultinin başında seni bozar.|Ultisinin başında kontrol at.
+Yu Zhong|Kırılgan dövüşçülere erken oyunda üstünsün.|Hareketli nişancılara skill tutturmak zor.|Hareketli kal, uzaktan vur.
+Yve|Yavaş tank ve dövüşçüyü menzilinle erit.|Dalan ve patlamalı rakip seni hedefler: arkada kur.|Ultisini açınca dibine dal.
+Zetian|Atılması az yakın dövüşçüyü uzaktan yıprat.|Ultini Valentina gibi rakipler takımına karşı kullanabilir.|Yaklaşıp baskı kur.
+Zhask||| Yuvalarını önce temizle, dibine gir.
+Zhuxin|Kısa menzilli, yavaş rakibe büyük üstünlüğün var.|Çevik ve patlamalı rakip seni indirir: mesafe koru.|Hızla yaklaş, ani hasarla bitir.
+Zilong|Kontrolü olmayan kırılganı ultinle kovala.|Yavaşlatma dışı sert kontrol seni durdurur.|Hedefli kontrolle tut.
